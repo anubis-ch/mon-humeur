@@ -1,0 +1,7 @@
+# Ne jamais publier de données personnelles
+*.json
+*.csv
+*.pdf
+!package.json
+.DS_Store
+Thumbs.db

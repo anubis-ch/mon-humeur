@@ -1,0 +1,11 @@
+Mon Humeur
+Copyright 2026 Mon Humeur contributors
+
+Distribué sous la licence Apache, version 2.0 (voir LICENSE).
+Distributed under the Apache License, Version 2.0 (see LICENSE).
+
+Les données météo proviennent d'Open-Meteo (https://open-meteo.com), sous licence
+CC BY 4.0. Elles sont demandées directement par l'appareil et ne font pas partie
+de ce dépôt.
+Weather data comes from Open-Meteo (https://open-meteo.com), licensed under
+CC BY 4.0. It is requested directly by the device and is not part of this repository.
